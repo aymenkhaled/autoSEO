@@ -54,3 +54,7 @@ runtime_packages/
 
 # Alembic
 apps/api/alembic/versions/*.pyc
+
+# Private working notes and local tooling
+attached_assets/
+.vercel-tmp/
